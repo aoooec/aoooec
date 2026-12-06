@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title desc">
+  <title id="title">유아름 · Backend Developer · AI Application</title>
+  <desc id="desc">AI 기능을 사용자 흐름까지 연결하는 백엔드 개발자입니다.</desc>
+  <rect x="1" y="1" width="898" height="182" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="40" y="40" width="4" height="104" rx="2" fill="#4493f8"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif">
+    <text x="70" y="78" fill="#f0f6fc" font-size="38" font-weight="700" letter-spacing="-0.5">유아름</text>
+    <text x="72" y="110" fill="#4493f8" font-size="18" font-weight="600">Backend Developer · AI Application</text>
+    <text x="71" y="144" fill="#f0f6fc" font-size="22" font-weight="500" letter-spacing="-0.3">AI 기능을 사용자 흐름까지 연결하는 백엔드 개발자입니다.</text>
+  </g>
+</svg>
